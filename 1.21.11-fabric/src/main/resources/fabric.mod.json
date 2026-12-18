@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "memepanicbutton",
+  "version": "${version}",
+  "name": "Meme Panic Button",
+  "description": "Have you ever wanted to press a big red button and just scream? Now you can!",
+  "authors": [
+    "Zimberkik"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/memepanicbutton/textures/panic.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.zimberkik.memepanicbutton.MemePanicButton1211"
+    ]
+  },
+  "mixins": [
+    "memepanicbutton.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

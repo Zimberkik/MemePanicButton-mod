@@ -1,0 +1,15 @@
+[
+{
+  "modid": "memepanicbutton",
+  "name": "Meme Panic Button",
+  "description": "Press P to panic.",
+  "version": "1.0",
+  "mcversion": "1.8.9",
+  "authorList": ["Zimberkik"],
+  "url": "",
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

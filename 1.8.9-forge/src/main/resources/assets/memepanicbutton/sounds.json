@@ -1,0 +1,20 @@
+{
+  "panic_sound": {
+    "category": "player",
+    "sounds": [
+      "panic_sound"
+    ]
+  },
+  "audio1": {
+    "category": "player",
+    "sounds": [
+      "audio1"
+    ]
+  },
+  "audio2": {
+    "category": "player",
+    "sounds": [
+      "audio2"
+    ]
+  }
+}

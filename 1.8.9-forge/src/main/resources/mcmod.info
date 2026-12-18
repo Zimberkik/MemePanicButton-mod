@@ -1,0 +1,15 @@
+[
+{
+  "modid": "memepanicbutton",
+  "name": "Meme Panic Button",
+  "description": "Have you ever wanted to press a big red button and just scream? Now you can!\n\nMeme Panic Button v2.0 is the perfect tool for those who want to add a little chaos to their Minecraft gameplay.\n\nHow it works:\n1. Press the 'P' (Panic) key.\n2. The mod plays one of three random sounds (33% chance each).\n3. If the third sound triggers, a meme dog will appear on your screen, staring right into your soul for 3 seconds. The image doesn't cover your crosshair!\n\nSpam protection: A built-in 15-second cooldown prevents you from turning panic into an endless circus.",
+  "version": "2.0",
+  "mcversion": "1.8.9",
+  "authorList": ["Zimberkik"],
+  "url": "",
+  "credits": "",
+  "logoFile": "panic.png",
+  "screenshots": [],
+  "dependencies": []
+}
+]

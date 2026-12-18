@@ -1,0 +1,29 @@
+{
+  "audio1": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "memepanicbutton:audio1",
+        "stream": false
+      }
+    ]
+  },
+  "audio2": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "memepanicbutton:audio2",
+        "stream": false
+      }
+    ]
+  },
+  "panic_sound": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "memepanicbutton:panic_sound",
+        "stream": false
+      }
+    ]
+  }
+}
